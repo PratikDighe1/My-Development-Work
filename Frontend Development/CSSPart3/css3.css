@@ -1,0 +1,16 @@
+div{
+    height: 100px;
+}
+h1{
+    border-width: 2px;
+    border-style: dashed;
+    border-color: rgb(243, 138, 57);
+}
+/*border property Box Model.*/
+button{
+    background-color: yellow;
+    border:3px solid blueviolet;
+    border-radius: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+}

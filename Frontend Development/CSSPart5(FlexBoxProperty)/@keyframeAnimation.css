@@ -1,0 +1,13 @@
+h1:hover{
+    background-color: rgba(0, 255, 255, 0.781);
+    animation-name: widthAnimation;
+    animation-duration: 4s;
+    animation-direction: normal;
+}
+@keyframes widthAnimation{
+    from{width: 300px;}
+    to{
+        width: 1000px;
+        background-color: blue;
+    }
+}

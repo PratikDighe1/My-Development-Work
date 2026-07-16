@@ -1,0 +1,16 @@
+div{
+    background-color: antiquewhite;
+}
+/* form{
+    background-color: aliceblue;
+} */
+
+input{
+    background-color:  #F8FAF9;
+}
+button{
+    background-color: inherit;
+}
+button:hover{
+    background-color: aqua;
+}

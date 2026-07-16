@@ -1,0 +1,12 @@
+body {
+    text-align: center;
+}
+
+div {
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin: auto;
+    padding-top: 1.75rem;
+    margin-top: 1.25rem;
+}

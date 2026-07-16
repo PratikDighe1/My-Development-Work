@@ -1,0 +1,15 @@
+h1{
+    border: 2px solid rgb(227, 10, 10);
+    width: 33.33%;
+}
+#outer{
+    width: 400px;
+    height: 400px;
+    background-color: antiquewhite;
+}
+#inner{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    margin-left: 10%; /* 10% => 40px */ 
+}

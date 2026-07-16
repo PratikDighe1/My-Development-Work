@@ -1,0 +1,20 @@
+#address{
+    background-color: rgba(0, 255, 255, 0.539);
+    margin-left: 1rem;
+}
+#add{
+    font-size: small;
+    box-shadow: 2px 2px 10px rgb(26, 44, 44);
+}
+#email{
+    background-color: rgba(0, 255, 255, 0.539);
+}
+#email-label{
+    box-shadow: 2px 2px 10px rgb(26, 44, 44);
+}
+#email:hover{
+    box-shadow: 2px 2px 10px rgb(26, 44, 44);
+}
+#address:hover{
+    box-shadow: 2px 2px 10px rgb(26, 44, 44);
+}

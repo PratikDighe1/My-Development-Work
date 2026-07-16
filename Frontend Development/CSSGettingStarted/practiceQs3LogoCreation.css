@@ -1,0 +1,9 @@
+h2{
+    text-align: center;
+    line-height: 1.1;
+    color: rgb(255, 184, 52);
+    letter-spacing: 0.5px;
+    font-family:Arial;
+    text-decoration: teal double underline;
+    text-transform: uppercase;
+}

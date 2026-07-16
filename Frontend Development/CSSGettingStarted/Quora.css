@@ -1,0 +1,46 @@
+h1,h3{
+    color: #b92b27;
+}
+*{
+    font-family: courier new;
+}
+/* descendent selector */
+.post a{
+    color: purple;
+    background-color: yellow;
+}
+p + h3{
+    text-decoration: underline;
+}
+.upvote{
+    color: aliceblue;
+    background-color: green;
+}
+.upvote + button{
+    color:cornflowerblue;
+    background-color: blue;
+}
+button:hover{
+    color: aliceblue;
+    background-color: black;
+}
+h3:hover{
+    text-decoration:line-through;
+}
+p:active{
+    font-weight: bold;
+    color: green;
+}
+input[type="radio"]:checked + label{
+    color: #b92b27;
+    font-weight: bold;
+}
+.post:nth-of-type(2){
+    background-color: antiquewhite;
+}
+#quora::first-letter{
+    color: blueviolet;
+}
+p::selection{
+    color: rgb(216, 218, 205);
+}

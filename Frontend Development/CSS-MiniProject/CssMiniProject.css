@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.main_box{
+    background: url("photo.jpg");
+    height: 100vh;
+    background-size: cover;
+}
+.btn_one{
+    color: rgb(220, 217, 217);
+    font-size: 30px;
+    font-weight: 900;
+    position: absolute;
+    left: 16px;
+    line-height: 60px;
+    cursor: pointer;
+}
+.sidebar_menu{
+    position: fixed;
+    left: -300px;
+    height: 100vh;
+    width: 200px;
+    background-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 7px rgba(255, 255, 255, 0.5);
+}
+
+.sidebar_menu .logo a{
+    position: absolute;
+    left: 50px;
+    top: 15px;
+    color: aliceblue;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+}
+.sidebar_menu .menu{
+    position: absolute;
+    width: 100%;
+    top: 80px;
+    /* left: 20px; */
+}
+.sidebar_menu .btn_two{
+    color: grey;
+    font-size: 25px;
+    font-weight: 900;
+    position: absolute;
+    top: 10px;
+    left: 175px;
+    line-height: 40px;
+    /* opacity: 0; */
+    cursor: pointer;
+}
+
+.sidebar_menu .menu li{
+    margin-top: 6px;
+    padding: 10px 20px;
+}
+.sidebar_menu .menu i,a{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 20px;
+}
+.sidebar_menu .menu i{
+    padding-right: 8px;
+}
+.sidebar_menu .social_media{
+    position: absolute;
+    left: 20%;
+    bottom: 40px;
+}
+.sidebar_menu .social_media i{
+    opacity: 0.5;
+    padding: 2px;
+}
+#check{
+    display: none;
+}
+.sidebar_menu .menu li:hover{
+    box-shadow: 0 0 7px rgba(255, 255, 255, 0.5);
+}
+.btn_one:hover{
+    font-size: 35px;
+    transition: 0.2s;
+}
+.btn_two:hover{
+    font-size: 30px;
+    transition: 0.2s;
+    color: aliceblue;
+    cursor: pointer;
+}
+.sidebar_menu .social_media i:hover{
+    opacity: 1;
+    transform: scale(1.1);
+}
+#check:checked ~ .sidebar_menu{
+    left: 0;
+}
+#check:checked ~ .btn_one{
+    opacity: 0;
+}
+#check:checked ~ .sidebar_menu .logo a{
+    left: 20px;
+}

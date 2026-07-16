@@ -1,0 +1,19 @@
+.card{
+    border: 2px solid black;
+    width: 150px;
+    display: inline-block;
+    margin-right: 10px auto;
+    height: 152px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.63);
+}
+.image{
+    padding-left: 23px;
+}
+.inner{
+    padding-left: 23px;
+    line-height: 0.1;
+} 
+.card:hover{
+    box-shadow: 2px 2px 10px black;
+}
+ 
